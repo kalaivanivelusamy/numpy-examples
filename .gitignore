@@ -1,0 +1,22 @@
+# Ignore Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.env
+.venv
+venv/
+ENV/
+
+# OS files
+.DS_Store
+
+# Notebook outputs (optional) - uncomment if you want to strip large data
+# *.nbconvert.ipynb
+
+# Logs / temp
+*.log
+*.tmp
